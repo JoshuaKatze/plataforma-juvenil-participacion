@@ -1,0 +1,24 @@
+{
+  "name": "plataforma-juvenil-participacion",
+  "version": "1.0.0",
+  "description": "**Nombre del estudiante:** Joshua Fernande \r **Nombre de la plataforma:** Plataforma Juvenil de Participación",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshuaKatze/plataforma-juvenil-participacion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JoshuaKatze/plataforma-juvenil-participacion/issues"
+  },
+  "homepage": "https://github.com/JoshuaKatze/plataforma-juvenil-participacion#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
